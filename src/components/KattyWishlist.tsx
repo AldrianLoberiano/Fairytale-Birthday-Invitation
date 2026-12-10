@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import confetti from 'canvas-confetti';
+import { fireConfetti } from '../confetti';
 import { Language, TRANSLATIONS } from '../translations';
 import { getAssetUrl } from '../utils';
 
@@ -121,7 +121,7 @@ const ScratchBox: React.FC<ScratchBoxProps> = ({ item, displayName, index, isRev
       if (scratchedRatio >= 0.80 && !isRevealed) {
         onReveal(item.id);
         if (playChime) playChime();
-        confetti({
+        fireConfetti({
           particleCount: 55,
           spread: 75,
           origin: { y: 0.62 },
