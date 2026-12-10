@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import confetti from 'canvas-confetti';
+import { fireConfetti } from '../confetti';
 import { Sparkles, Calendar as CalendarIcon, CheckCircle2, Clock } from 'lucide-react';
 import { Language, TRANSLATIONS } from '../translations';
 import { getAssetUrl } from '../utils';
@@ -26,7 +26,7 @@ export const FloatingRoyalCalendar: React.FC<FloatingRoyalCalendarProps> = ({
       if (playChime) playChime();
 
       // Fairytale colorful confetti burst
-      confetti({
+      fireConfetti({
         particleCount: 75,
         spread: 85,
         origin: { y: 0.45 },
