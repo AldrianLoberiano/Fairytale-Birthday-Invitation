@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import confetti from 'canvas-confetti';
+import { fireConfetti } from './confetti';
 import { MagicalFairyFlight } from './components/MagicalFairyFlight';
 import { CakeShineRays } from './components/CakeShineRays';
 import { FloatingBalloons } from './components/FloatingBalloons';
@@ -297,7 +297,7 @@ export default function App() {
   const triggerEnvelopeTransition = () => {
     if (isVideoZooming) return;
     setIsVideoZooming(true);
-    confetti({
+    fireConfetti({
       particleCount: 160,
       spread: 100,
       origin: { y: 0.5 },
@@ -326,7 +326,7 @@ export default function App() {
     if (!isCakeSplit) {
       setIsCakeSplit(true);
       playMagicChime();
-      confetti({
+      fireConfetti({
         particleCount: 120,
         spread: 90,
         origin: { y: 0.5 },
