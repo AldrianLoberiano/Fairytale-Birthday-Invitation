@@ -11,7 +11,7 @@ import { FloatingRoyalCalendar } from './components/FloatingRoyalCalendar';
 import { Language, TRANSLATIONS } from './translations';
 import { getAssetUrl } from './utils';
 import { 
-  MapPin, Volume2, VolumeX, Star, Compass 
+  MapPin, Volume2, VolumeX, Star
 } from 'lucide-react';
 
 export default function App() {
@@ -1024,11 +1024,9 @@ export default function App() {
                       {t.dressCodeTitle}
                     </h3>
 
-                    <div className="backdrop-blur-md bg-gradient-to-br from-pink-100/90 via-purple-50/80 to-white/90 border-2 border-pink-200/90 rounded-3xl p-5 sm:p-6 shadow-[0_10px_25px_rgba(244,114,182,0.18)] relative overflow-hidden">
-                      <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-pink-400 via-purple-400 to-amber-400" />
-                      
+                    <div className="border border-pink-300/70 rounded-3xl p-5 sm:p-6 shadow-[0_10px_25px_rgba(244,114,182,0.12)] relative overflow-hidden">
                       <div className="flex flex-col items-center gap-2">
-                        <div className="w-12 h-12 rounded-2xl bg-white/90 border border-pink-200 shadow-sm flex items-center justify-center text-2xl">
+                        <div className="w-12 h-12 rounded-2xl border border-pink-200/70 shadow-sm flex items-center justify-center text-2xl">
                           👑
                         </div>
                         
@@ -1095,36 +1093,49 @@ export default function App() {
                     </div>
                   </div>
 
-                  {/* Beautiful Royal Gradient Border & Shadow Frame */}
-                  <div className="relative p-2 rounded-3xl bg-gradient-to-tr from-pink-300 via-purple-300 to-amber-200 shadow-[0_16px_36px_rgba(236,72,153,0.22)] ring-4 ring-pink-100/80">
-                    <div className="w-full h-56 rounded-[20px] overflow-hidden border-2 border-white/90 relative shadow-inner">
-                      <iframe
-                        title="Venue Google Map"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215621447087!2d-73.98513842393321!3d40.75889497138682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a8ae0df7!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
-                        width="100%"
-                        height="100%"
-                        style={{ border: 0 }}
-                        allowFullScreen={true}
-                        loading="lazy"
-                        referrerPolicy="no-referrer-when-downgrade"
-                        className="w-full h-full object-cover"
-                      />
+                  <div className="rounded-[1.75rem] border border-white/80 bg-white/35 p-1.5 shadow-[0_14px_32px_rgba(91,33,182,0.14)] ring-1 ring-purple-200/60">
+                    <div
+                      role="img"
+                      aria-label="Decorative storybook map of Fairyland"
+                      className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.35rem] bg-[radial-gradient(ellipse_at_18%_20%,rgba(253,230,138,0.78),transparent_35%),radial-gradient(ellipse_at_82%_22%,rgba(167,243,208,0.78),transparent_38%),radial-gradient(ellipse_at_28%_82%,rgba(186,230,253,0.82),transparent_40%),linear-gradient(135deg,#fce7f3,#ede9fe_52%,#dbeafe)]"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 400 300"
+                        preserveAspectRatio="none"
+                        className="absolute inset-0 h-full w-full"
+                      >
+                        <path d="M-25 238C45 190 58 274 126 237S209 190 254 229 326 275 425 198" fill="none" stroke="#7dd3fc" strokeOpacity=".55" strokeWidth="30" />
+                        <path d="M-25 238C45 190 58 274 126 237S209 190 254 229 326 275 425 198" fill="none" stroke="#fff" strokeOpacity=".72" strokeWidth="3" />
+                        <path d="M-20 92C48 110 68 45 131 73S223 125 270 87 354 39 420 63" fill="none" stroke="#fff" strokeOpacity=".92" strokeWidth="18" strokeLinecap="round" />
+                        <path d="M-20 92C48 110 68 45 131 73S223 125 270 87 354 39 420 63" fill="none" stroke="#f9a8d4" strokeOpacity=".7" strokeWidth="3" strokeDasharray="2 8" strokeLinecap="round" />
+                        <path d="M80-20C111 41 83 92 126 136S191 197 167 320" fill="none" stroke="#fff" strokeOpacity=".86" strokeWidth="15" strokeLinecap="round" />
+                        <path d="M80-20C111 41 83 92 126 136S191 197 167 320" fill="none" stroke="#c4b5fd" strokeOpacity=".72" strokeWidth="3" strokeDasharray="2 8" strokeLinecap="round" />
+                        <path d="M302-20C269 34 329 89 294 132S256 204 330 320" fill="none" stroke="#fff" strokeOpacity=".86" strokeWidth="15" strokeLinecap="round" />
+                        <path d="M302-20C269 34 329 89 294 132S256 204 330 320" fill="none" stroke="#c4b5fd" strokeOpacity=".72" strokeWidth="3" strokeDasharray="2 8" strokeLinecap="round" />
+                        <circle cx="45" cy="158" r="20" fill="#fff" fillOpacity=".42" />
+                        <circle cx="353" cy="153" r="29" fill="#fff" fillOpacity=".38" />
+                        <circle cx="223" cy="37" r="16" fill="#fff" fillOpacity=".46" />
+                      </svg>
+                      <span aria-hidden="true" className="absolute left-[13%] top-[43%] text-2xl drop-shadow-sm">🌸</span>
+                      <span aria-hidden="true" className="absolute right-[13%] top-[47%] text-2xl drop-shadow-sm">☁️</span>
+                      <span aria-hidden="true" className="absolute bottom-[13%] left-[46%] text-xl drop-shadow-sm">✨</span>
+                      <div className="absolute left-[54%] top-[41%] -translate-x-1/2 -translate-y-1/2">
+                        <span className="absolute -inset-2 animate-ping rounded-full bg-pink-300/40" />
+                        <span className="relative flex h-11 w-11 items-center justify-center rounded-full border-2 border-white bg-pink-500 text-white shadow-lg">
+                          <MapPin className="h-6 w-6" fill="currentColor" />
+                        </span>
+                      </div>
+                      <div className="absolute left-1/2 top-[56%] -translate-x-1/2 rounded-full border border-white/90 bg-white/85 px-3 py-1 text-[10px] font-bold text-purple-900 shadow-md backdrop-blur-sm sm:text-xs">
+                        {t.venueName}
+                      </div>
                     </div>
                   </div>
 
                   <div className="flex flex-col items-center gap-2 pt-1">
-                    <p className="font-fredoka text-xs font-semibold text-purple-950">
+                    <p className="rounded-full border border-white/80 bg-white/35 px-3 py-1 font-fredoka text-xs font-semibold text-purple-950">
                       {t.valetParking}
                     </p>
-                    <a 
-                      href="https://maps.google.com/?q=Times+Square+New+York" 
-                      target="_blank" 
-                      rel="noreferrer"
-                      className="bg-pink-600 hover:bg-pink-500 text-white text-xs font-bold px-4 py-2 rounded-xl shadow-md hover:shadow-lg transition flex items-center gap-1.5 font-fredoka hover:scale-105 transform duration-200"
-                    >
-                      <Compass className="w-3.5 h-3.5" />
-                      {t.openInMaps}
-                    </a>
                   </div>
                 </motion.div>
 
