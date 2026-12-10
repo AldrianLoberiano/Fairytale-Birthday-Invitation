@@ -132,8 +132,6 @@ export const FloatingRoyalCalendar: React.FC<FloatingRoyalCalendarProps> = ({
               transition={{ duration: 0.45, ease: 'easeOut' }}
               className="mt-1.5 w-full max-w-[280px] sm:max-w-[320px] bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-xl border-2 border-pink-200 text-center relative overflow-hidden ring-4 ring-pink-100/50"
             >
-              <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-amber-400 via-pink-500 to-purple-600" />
-              
               {(() => {
                 const t = TRANSLATIONS[lang] || TRANSLATIONS.en;
                 return (
